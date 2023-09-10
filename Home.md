@@ -13,4 +13,4 @@ Asdff sdfgg fgghh
 
 | col1 | col2 | col3 | 
 |______|______|______|
-|Lamar | samar | nona |
+|Lamar |samar |nona |
