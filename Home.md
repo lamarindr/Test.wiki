@@ -12,5 +12,5 @@ Asdff sdfgg fgghh
 2- Close
 
 | col1 | col2 | col3 | 
-|______|______|______|
+|——————|——————|—————-|
 |Lamar |samar |nona |
