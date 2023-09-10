@@ -1,3 +1,5 @@
+
+***
 Welcome to the Test wiki
 # overview 
 my name is Lamar
@@ -8,3 +10,6 @@ Asdff sdfgg fgghh
 
 1- Open 
 2- Close
+
+| col1 | col2 | col3 | 
+______|______|______
